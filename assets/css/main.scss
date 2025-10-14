@@ -53,10 +53,9 @@ img.author__avatar,
   border-radius: 0 !important;
   border: none !important;
   box-shadow: none !important;
-  width: 100% !important;       /* Slightly smaller width than container */
-  height: 150% !important;     /* Makes the photo a bit taller */
-  object-fit: cover;           /* Ensures image fills the space neatly */
+  width: 90% !important;
+  aspect-ratio: 4 / 5;         /* Makes it a clean vertical rectangle */
+  object-fit: cover;
   margin: 0 auto;
-  padding: 0;
 }
 
