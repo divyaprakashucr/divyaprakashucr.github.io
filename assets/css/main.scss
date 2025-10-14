@@ -43,3 +43,15 @@
 a {
   color: black !important;
 }
+
+/* --- Make profile image rectangular instead of circular --- */
+
+img.author__avatar,
+.profile-pic,
+.avatar {
+  border-radius: 0 !important;   /* Removes the round shape */
+  width: 220px;                  /* Adjust size if needed */
+  height: auto;                  /* Keeps proportions */
+  object-fit: cover;             /* Crops nicely if the image is large */
+}
+
