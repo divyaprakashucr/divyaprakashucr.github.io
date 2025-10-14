@@ -50,13 +50,13 @@ img.author__avatar,
 .profile-pic,
 .avatar {
   display: block;
-  border-radius: 0 !important;   /* Removes roundness */
-  border: none !important;       /* Removes frame line */
-  box-shadow: none !important;   /* Removes any shadow */
-  width: 100% !important;        /* Full container width */
-  height: auto !important;       /* Keeps proportions */
-  object-fit: cover;             /* Crops nicely if image ratio differs */
-  margin: 0 auto;                /* Centers image */
+  border-radius: 0 !important;
+  border: none !important;
+  box-shadow: none !important;
+  width: 90% !important;       /* Slightly smaller width than container */
+  height: 120% !important;     /* Makes the photo a bit taller */
+  object-fit: cover;           /* Ensures image fills the space neatly */
+  margin: 0 auto;
   padding: 0;
 }
 
