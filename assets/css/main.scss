@@ -44,14 +44,19 @@ a {
   color: black !important;
 }
 
-/* --- Make profile image rectangular instead of circular --- */
+/* --- Rectangular profile photo --- */
 
 img.author__avatar,
 .profile-pic,
 .avatar {
-  border-radius: 0 !important;   /* Removes the round shape */
-  width: 220px;                  /* Adjust size if needed */
-  height: auto;                  /* Keeps proportions */
-  object-fit: cover;             /* Crops nicely if the image is large */
+  display: block;
+  border-radius: 0 !important;   /* Removes roundness */
+  border: none !important;       /* Removes frame line */
+  box-shadow: none !important;   /* Removes any shadow */
+  width: 100% !important;        /* Full container width */
+  height: auto !important;       /* Keeps proportions */
+  object-fit: cover;             /* Crops nicely if image ratio differs */
+  margin: 0 auto;                /* Centers image */
+  padding: 0;
 }
 
