@@ -7,9 +7,11 @@ author_profile: true
 
 ## Publications
 
-* **Prakash, Divya**, Mehdi Nemati, Ariel Dinar, Cory Struthers, Scott Mackenzie, and Matthew S. Shugart. "[Advancements to the Ricardian Analysis in the Past Quarter of the Century](https://www.worldscientific.com/doi/abs/10.1142/S2010007823500318?srsltid=AfmBOorqQxO-nCH3FJ1KS-l8MG4AYhe5OxFPvUhNDdCzvTaDg4z5vtz9)." Climate Change Economics 15, no. 03 (2024): 2350031.
+* **Prakash, Divya**, Mehdi Nemati, Ariel Dinar, Scott MacKenzie, Cory Struthers, and Matthew S. Shugart. “[Impact of Drought on Adoption of Irrigation Technologies and Agricultural Land Use in California](https://ageconsearch.umn.edu/record/376279/files/JARE376279.pdf?version=1)” _Journal of Agricultural and Resource Economics_ 51.3 (2026): 484-501.
+  
+* **Prakash, Divya**, Mehdi Nemati, Ariel Dinar, Cory Struthers, Scott Mackenzie, and Matthew S. Shugart. "[Advancements to the Ricardian Analysis in the Past Quarter of the Century](https://www.worldscientific.com/doi/abs/10.1142/S2010007823500318?srsltid=AfmBOorqQxO-nCH3FJ1KS-l8MG4AYhe5OxFPvUhNDdCzvTaDg4z5vtz9)." _Climate Change Economics_ 15, no. 03 (2024): 2350031.
 
-* **Prakash, Divya**, Erik Porse, Mehdi Nemati, Rachel Shellabarger, and Ariel Dinar. 2025. “[Adoption Patterns of On-Farm Nutrient Management Practices and Nitrogen Application Rates in California’s Central Valley](https://californiaagriculture.org/article/143970-adoption-patterns-of-on-farm-nutrient-management-practices-and-nitrogen-application-rates-in-california-s-central-valley).” California Agriculture 79 (2): 61–69.
+* **Prakash, Divya**, Erik Porse, Mehdi Nemati, Rachel Shellabarger, and Ariel Dinar. 2025. “[Adoption Patterns of On-Farm Nutrient Management Practices and Nitrogen Application Rates in California’s Central Valley](https://californiaagriculture.org/article/143970-adoption-patterns-of-on-farm-nutrient-management-practices-and-nitrogen-application-rates-in-california-s-central-valley).” _California Agriculture_ 79 (2): 61–69.
 
 ## Policy Reports
 
